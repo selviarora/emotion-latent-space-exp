@@ -8,7 +8,7 @@ Usage:
 Or batch process all actors:
     for i in {01..24}; do
         python extract_hubert_soft.py \\
-            --input_dir "/Users/selvi.arora/Desktop/Audio_Speech_Actors_01-24 2/Actor_$i" \\
+            --input_dir "/path/to/Audio_Speech_Actors_01-24 2/Actor_$i" \\
             --output_dir "embeddings/actor$(printf '%02d' $i)"
     done
 """

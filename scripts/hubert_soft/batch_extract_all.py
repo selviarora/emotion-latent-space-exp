@@ -3,7 +3,7 @@
 Batch extract hubert-soft embeddings for all 24 actors.
 
 Usage:
-    python batch_extract_all.py --audio_root "/Users/selvi.arora/Desktop/Audio_Speech_Actors_01-24 2"
+    python batch_extract_all.py --audio_root "/path/to/Audio_Speech_Actors_01-24 2"
 """
 
 import argparse
